@@ -1,16 +1,32 @@
 {
-  "cleanUrls": true,
-  "redirects": [
+  "routes": [
     {
-      "source": "/",
-      "has": [{ "type": "host", "value": "the-passing-place.stillhousepictures.com" }],
-      "destination": "/the-passing-place-deck/",
-      "permanent": false
+      "src": "^/$",
+      "has": [{ "type": "host", "value": "the-passing-place\\.stillhousepictures\\.com" }],
+      "dest": "/the-passing-place-deck/index.html"
     },
     {
-      "source": "/the-passing-place",
-      "destination": "/the-passing-place-deck/",
-      "permanent": true
+      "src": "^/the-passing-place/?$",
+      "headers": { "Location": "https://the-passing-place.stillhousepictures.com/" },
+      "status": 308
+    },
+    {
+      "src": "^/frames-of-us/?$",
+      "headers": { "Location": "/frames-of-us-deck/" },
+      "status": 308
+    },
+    {
+      "src": "^/(the-passing-place-deck|frames-of-us-deck)/?$",
+      "dest": "/$1/index.html"
+    },
+    {
+      "src": "^/(the-passing-place-treatment|this-house-remembers-treatment)\\.html$",
+      "headers": { "Location": "/$1" },
+      "status": 308
+    },
+    {
+      "src": "^/(the-passing-place-treatment|this-house-remembers-treatment)/?$",
+      "dest": "/$1.html"
     }
   ]
 }
