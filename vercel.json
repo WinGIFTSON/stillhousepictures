@@ -20,16 +20,20 @@
       "dest": "/this-house-remembers-deck/index.html"
     },
     {
-      "src": "^/(the-passing-place-deck|frames-of-us-deck|this-house-remembers-deck)/?$",
+      "src": "^/a-dance-in-the-rain/?$",
+      "dest": "/a-dance-in-the-rain-deck/index.html"
+    },
+    {
+      "src": "^/(the-passing-place-deck|frames-of-us-deck|this-house-remembers-deck|a-dance-in-the-rain-deck)/?$",
       "dest": "/$1/index.html"
     },
     {
-      "src": "^/(the-passing-place-treatment|this-house-remembers-treatment)\\.html$",
+      "src": "^/(the-passing-place-treatment|this-house-remembers-treatment|a-dance-in-the-rain-treatment)\\.html$",
       "headers": { "Location": "/$1" },
       "status": 308
     },
     {
-      "src": "^/(the-passing-place-treatment|this-house-remembers-treatment)/?$",
+      "src": "^/(the-passing-place-treatment|this-house-remembers-treatment|a-dance-in-the-rain-treatment)/?$",
       "dest": "/$1.html"
     }
   ]
