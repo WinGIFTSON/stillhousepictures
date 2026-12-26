@@ -13,11 +13,15 @@
 
 .paper:not(.dark) .theme-row p{color:var(--muted);opacity:1}.paper:not(.dark) .theme-row{border-color:var(--line)}.closing .contact{font:15px/1.8 var(--sans);margin-top:24px}.hib{color:#a3302a}.dark .hib{color:#e07a6e}
 
-.hero{background:#252521;background-image:linear-gradient(90deg,#171a17e6,#171a1740),url("ijoko-compound.jpg");background-position:center,center;background-size:cover}
+.hero{background:#090706;isolation:isolate;overflow:hidden}
+.cover-flower{position:absolute;z-index:-2;inset:0 0 0 auto;width:65%;height:100%;object-fit:cover;object-position:center 35%;background:none}
+.hero::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#090706 5%,#090706e6 32%,#09070624 68%,transparent),linear-gradient(0deg,#090706af,transparent 24%)}
 .hero .eyebrow{max-width:44rem}
 .hero h1,.closing h2{letter-spacing:0;text-wrap:balance}
+.compound-still{margin:0 0 36px}
+.compound-still img{aspect-ratio:16/9;object-fit:cover}
 .closing{grid-template-columns:1fr}
 .closing-copy{max-width:66rem}
 .page-footer{flex-wrap:wrap;gap:4px 20px}
 .contact a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
-@media(max-width:650px){.hero{background-position:center,61% center}.hero h1,.closing h2{font-size:clamp(40px,12vw,72px)}}
+@media(max-width:650px){.cover-flower{width:100%;object-position:center 30%}.hero::before{background:linear-gradient(90deg,#0907068f,#09070618),linear-gradient(0deg,#090706 2%,#0907066b 40%,transparent 85%)}.hero h1,.closing h2{font-size:clamp(40px,12vw,72px)}}
