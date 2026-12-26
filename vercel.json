@@ -1,13 +1,12 @@
 {
   "cleanUrls": true,
-  "rewrites": [
+  "redirects": [
     {
       "source": "/",
       "has": [{ "type": "host", "value": "the-passing-place.stillhousepictures.com" }],
-      "destination": "/the-passing-place-deck/"
-    }
-  ],
-  "redirects": [
+      "destination": "/the-passing-place-deck/",
+      "permanent": false
+    },
     {
       "source": "/the-passing-place",
       "destination": "/the-passing-place-deck/",
