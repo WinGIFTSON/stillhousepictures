@@ -1,3 +1,10 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/the-passing-place",
+      "destination": "/the-passing-place-deck/",
+      "permanent": true
+    }
+  ]
 }
