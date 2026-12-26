@@ -16,7 +16,11 @@
       "status": 308
     },
     {
-      "src": "^/(the-passing-place-deck|frames-of-us-deck)/?$",
+      "src": "^/this-house-remembers/?$",
+      "dest": "/this-house-remembers-deck/index.html"
+    },
+    {
+      "src": "^/(the-passing-place-deck|frames-of-us-deck|this-house-remembers-deck)/?$",
       "dest": "/$1/index.html"
     },
     {
