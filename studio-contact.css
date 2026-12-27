@@ -1,0 +1,10 @@
+#studio-contact{width:min(35rem,calc(100% - 2rem));max-height:calc(100dvh - 2rem);padding:clamp(1rem,4vw,2rem);border:1px solid #716459;border-radius:.5rem;background:#16191b;color:#faf5ed;overflow:auto}
+#studio-contact::backdrop{background:#080a0bc9}
+#studio-contact h2{margin:0 3rem 1rem 0}
+.studio-close{position:absolute;right:.75rem;top:.75rem;background:none;color:inherit;border:0;min-width:44px;min-height:44px;font-size:1.6rem;cursor:pointer}
+#studio-contact-form{display:grid;gap:.7rem}
+#studio-contact-form label:not([hidden]){display:grid;gap:.2rem}
+#studio-contact-form input,#studio-contact-form textarea{box-sizing:border-box;width:100%;padding:.55rem;border:1px solid #706762;border-radius:.25rem;background:#22272b;color:#fff;font:inherit;font-size:1rem}
+#studio-contact-form button{min-height:44px;cursor:pointer}
+#studio-contact-form p{margin:0}
+#studio-contact-draft{color:inherit;text-decoration:underline}

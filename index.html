@@ -38,7 +38,7 @@
         </p>
         <div class="hero-actions">
           <a class="button gold" href="#slate">View Slate</a>
-          <a class="button silver" href="mailto:hello@stillhousepictures.com">Contact Studio</a>
+          <a class="button silver" href="#contact" id="open-studio-contact">Contact Studio</a>
         </div>
       </div>
       <aside class="hero-meta" aria-label="Company focus">
@@ -232,5 +232,22 @@
       </div>
     </section>
   </main>
+  <dialog id="studio-contact" aria-labelledby="studio-contact-title">
+    <form method="dialog"><button class="studio-close" aria-label="Close form">×</button></form>
+    <h2 id="studio-contact-title">Contact Studio</h2>
+    <form id="studio-contact-form">
+      <label>Name<input name="name" autocomplete="name" maxlength="120" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label>Phone (optional)<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      <label>Subject<input name="subject" maxlength="160" required></label>
+      <label>Message<textarea name="message" rows="5" maxlength="5000" required></textarea></label>
+      <label hidden>Leave blank<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button type="submit" class="button silver">Send message</button>
+      <p id="studio-contact-status" role="status"></p>
+      <a id="studio-contact-draft" hidden>Open email draft</a>
+    </form>
+  </dialog>
+  <link rel="stylesheet" href="/studio-contact.css">
+  <script src="/studio-contact.js" defer></script>
 </body>
 </html>
