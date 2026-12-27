@@ -1,0 +1,33 @@
+/* Shared layout rules for the film pitch decks. */
+html { scroll-padding-top: 5rem; }
+[id] { scroll-margin-top: 4.75rem; }
+img, video, iframe, svg { max-inline-size: 100%; }
+img, video { block-size: auto; }
+figure, .split > *, .characters > *, .visual-notes > *, .theme-row > * { min-inline-size: 0; }
+p, li, figcaption, .contact, .page-footer { overflow-wrap: anywhere; }
+.page-footer { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+.page-footer a, .index-toggle { min-block-size: 44px; display: inline-flex; align-items: center; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+#deck-chapters, #index { max-block-size: calc(100dvh - 5rem); overflow-y: auto; overscroll-behavior: contain; }
+#deck-chapters a, #index a { min-block-size: 44px; }
+#creative-references { max-inline-size: 92rem; margin-inline: auto; }
+@media (max-width: 1024px) {
+  .hero { min-block-size: min(48rem, 88svh); }
+}
+@media (max-width: 640px) {
+  html { scroll-padding-top: 4rem; }
+  [id] { scroll-margin-top: 4rem; }
+  .hero { min-block-size: min(42rem, 86svh); }
+  .hero h1 { font-size: clamp(2.6rem, 10vw, 4.5rem); overflow-wrap: anywhere; }
+  .hero-top, .hero-bottom, .section-label { flex-wrap: wrap; gap: .4rem 1rem; }
+  .hero-bottom a { min-height: 44px; }
+  .split, .visual-notes, .reference-images, .visual-feature, .themes-layout { grid-template-columns: minmax(0, 1fr); }
+  .page-footer > * { max-inline-size: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+@media print {
+  .index-toggle, #index, .page-footer { display: none; }
+}
