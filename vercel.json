@@ -1,6 +1,16 @@
 {
   "routes": [
     {
+      "src": "^/before-night-comes(?:-deck)?/?$",
+      "headers": { "Location": "/before-night-comes-deck/index.html" },
+      "status": 308
+    },
+    {
+      "src": "^/(?:before-night-comes-treatment|projects/before-night-comes)/?$",
+      "headers": { "Location": "/before-night-comes-deck/treatment.pdf" },
+      "status": 308
+    },
+    {
       "src": "^/death-is-a-woman/?$",
       "headers": { "Location": "/death-is-a-woman/index.html" },
       "status": 308
