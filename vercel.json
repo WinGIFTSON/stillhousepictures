@@ -1,33 +1,55 @@
 {
   "routes": [
     {
-      "src": "^/before-night-comes(?:-deck)?/?$",
-      "headers": { "Location": "/before-night-comes-deck/index.html" },
+      "src": "^/before-night-comes(?:-deck)?(?:/index\\.html)?/?$",
+      "headers": {
+        "Location": "https://before.stillhousepictures.com/"
+      },
       "status": 308
     },
     {
-      "src": "^/(?:before-night-comes-treatment|projects/before-night-comes)/?$",
-      "headers": { "Location": "/before-night-comes-deck/treatment.pdf" },
+      "src": "^/(?:before-night-comes-treatment|projects/before-night-comes|before-night-comes-deck/treatment\\.html)/?$",
+      "headers": {
+        "Location": "https://before.stillhousepictures.com/treatment.html"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/before-night-comes-deck/press-kit\\.html$",
+      "headers": {
+        "Location": "https://before.stillhousepictures.com/press-kit.html"
+      },
       "status": 308
     },
     {
       "src": "^/death-is-a-woman/?$",
-      "headers": { "Location": "/death-is-a-woman/index.html" },
+      "headers": {
+        "Location": "/death-is-a-woman/index.html"
+      },
       "status": 308
     },
     {
       "src": "^/$",
-      "has": [{ "type": "host", "value": "the-passing-place\\.stillhousepictures\\.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "the-passing-place\\.stillhousepictures\\.com"
+        }
+      ],
       "dest": "/the-passing-place-deck/index.html"
     },
     {
       "src": "^/the-passing-place/?$",
-      "headers": { "Location": "https://the-passing-place.stillhousepictures.com/" },
+      "headers": {
+        "Location": "https://the-passing-place.stillhousepictures.com/"
+      },
       "status": 308
     },
     {
       "src": "^/frames-of-us/?$",
-      "headers": { "Location": "/frames-of-us-deck/" },
+      "headers": {
+        "Location": "/frames-of-us-deck/"
+      },
       "status": 308
     },
     {
@@ -43,13 +65,25 @@
       "dest": "/$1/index.html"
     },
     {
-      "src": "^/(the-passing-place-treatment|this-house-remembers-treatment|a-dance-in-the-rain-treatment)\\.html$",
-      "headers": { "Location": "/$1" },
+      "src": "^/the-passing-place-treatment(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/the-passing-place-deck/treatment.html"
+      },
       "status": 308
     },
     {
-      "src": "^/(the-passing-place-treatment|this-house-remembers-treatment|a-dance-in-the-rain-treatment)/?$",
-      "dest": "/$1.html"
+      "src": "^/this-house-remembers-treatment(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/this-house-remembers-deck/treatment.html"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/a-dance-in-the-rain-treatment(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/a-dance-in-the-rain-deck/treatment.html"
+      },
+      "status": 308
     }
   ]
 }
